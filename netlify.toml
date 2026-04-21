@@ -1,0 +1,13 @@
+[build]
+  publish = "mothers-day"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.headers]
+  [[context.production.headers.values]]
+  for = "/*"
+  [context.production.headers.values.headers]
+  Cache-Control = "public, max-age=0, must-revalidate"
